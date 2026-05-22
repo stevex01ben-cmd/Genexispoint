@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Portfolio | GENEXIS POINT</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Orbitron:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="mobile.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">GENEXIS POINT</div>
+        <span class="nav-dot"></span>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#series">Series</a></li>
+                <li><a href="portfolio.html" style="color: var(--accent-primary); font-weight: 700;">Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="portfolio-header">
+            <h1 class="section-title">Digital Portfolio</h1>
+            <p class="section-subtitle">A collection of digital art, character designs, graphic designs and
+                world-building concepts by OGUNTUASE STEPHEN.</p>
+        </section>
+
+        <section class="portfolio-container">
+            <div class="art-grid" id="artGrid">
+                <!-- Artworks will be populated here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 GENEXIS POINT. All rights reserved.</p>
+        <p>
+            <a href="terms.html">Terms & Conditions</a> | <a href="privacy.html">Privacy Policy</a>
+        </p>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+    <script>
+        const artworkFiles = [
+            "artwork (1).gif", "artwork (1).jpg", "artwork (1).png",
+            "artwork (2).gif", "artwork (2).png", "artwork (3).gif",
+            "artwork (3).png", "artwork (4).gif", "artwork (5).gif",
+            "artwork (5).png", "artwork (6).png",
+            "artwork (7).png", "artwork (8).png", "artwork (9).png",
+            "artwork (10).png", "artwork (11).png", "artwork (12).png",
+            "artwork (13).png", "artwork (14).png", "artwork (15).png",
+            "artwork (16).png", "artwork (17).png", "artwork (18).png",
+            "artwork (19).png", "artwork (20).png", "artwork (21).png",
+            "artwork (22).png", "artwork (23).png", "artwork (24).png",
+            "artwork (25).png", "artwork (26).png", "artwork (27).png",
+            "artwork (28).png", "artwork (29).png", "artwork (31).jpg",
+            "artwork (32).jpg", "artwork (33).jpg", "artwork (34).jpg",
+            "artwork (35).png", "artwork (36).png", "artwork (37).png",
+            "artwork (38).png", "artwork (39).png", "artwork (40).png",
+            "artwork (41).png", "artwork (42).png", "artwork (43).png",
+            "artwork (44).png", "artwork (45).gif", "artwork (45).jpg",
+            "artwork (45).png", "artwork (46).gif", "artwork (46).jpg",
+            "artwork (46).png", "artwork (47).gif", "artwork (47).jpg",
+            "artwork (47).png", "artwork (48).gif", "artwork (48).jpg",
+            "artwork (48).png", "artwork (49).gif", "artwork (49).jpg",
+            "artwork (50).gif", "artwork (50).jpg", "artwork (51).gif",
+            "artwork (51).jpg", "artwork (52).gif", "artwork (52).jpg",
+            "artwork (53).gif", "artwork (53).jpg", "artwork (54).gif",
+            "artwork (54).jpg", "artwork (55).gif", "artwork (55).jpg",
+            "artwork (56).gif", "artwork (56).jpg", "artwork (57).gif",
+            "artwork (57).jpg", "artwork (58).jpg", "artwork (59).jpg",
+            "artwork (60).jpg", "artwork (61).jpg",
+            "artwork (62).jpg", "artwork (63).jpg", "artwork (64).jpg",
+            "artwork (65).png", "artwork (66).png", "artwork (67).png",
+            "artwork (68).png", "artwork (69).png", "artwork (70).png",
+            "artwork (71).png", "artwork (72).png", "artwork (73).png",
+            "artwork (74).png", "artwork (75).png", "artwork (76).png",
+            "artwork (77).png", "artwork (78).png", "artwork (79).png",
+            "artwork (80).png", "artwork (81).png", "artwork (82).png",
+            "artwork (83).png", "artwork (84).png", "artwork (85).png",
+            "artwork (86).png", "artwork (87).png", "artwork (88).png",
+            "artwork (89).png", "artwork (90).png", "artwork (91).png",
+            "artwork (92).png", "artwork (93).png", "artwork (94).png",
+            "artwork (95).png", "artwork (96).png", "artwork (97).png",
+            "artwork (98).png", "artwork (99).png", "artwork (100).png",
+            "artwork (101).png", "artwork (102).png", "artwork (103).png",
+            "artwork (104).png", "artwork (105).png", "artwork (106).png",
+            "artwork (107).png", "artwork (108).png", "artwork (109).png",
+            "artwork (110).png", "artwork (111).png", "artwork (112).png",
+            "artwork (113).png", "artwork (114).png", "artwork (115).png",
+            "artwork (116).png", "artwork (117).png", "artwork (118).png",
+            "artwork (119).png", "artwork (120).png", "artwork (121).png",
+            "artwork (122).png", "artwork (123).png", "artwork (124).png",
+            "artwork (125).png", "artwork (126).png", "artwork (127).png",
+            "artwork (128).png", "artwork (129).png", "artwork (130).png",
+            "artwork (131).png", "artwork (132).png", "artwork (133).png",
+            "artwork (134).png", "artwork (135).png", "artwork (136).png",
+            "artwork (137).png", "artwork (138).png", "artwork (139).png",
+            "artwork (140).png", "artwork (141).png", "artwork (142).png",
+            "artwork (143).png", "artwork (144).png", "artwork (145).png",
+            "artwork (146).png", "artwork (147).png", "artwork (148).png",
+            "artwork (149).png", "artwork (150).png", "artwork (151).png",
+            "artwork (152).png", "artwork (153).png", "artwork (154).png",
+            "artwork (155).png", "artwork (156).png", "artwork (157).png",
+            "artwork (158).png", "artwork (159).png", "artwork (160).png",
+            "artwork (161).png", "artwork (162).png", "artwork (163).png",
+            "artwork (164).png", "artwork (165).png", "artwork (166).png",
+            "artwork (167).png", "artwork (168).png", "artwork (169).png",
+            "artwork (170).png", "artwork (171).png", "artwork (172).png",
+            "artwork (173).png", "artwork (174).png", "artwork (175).png",
+            "artwork (178).png", "artwork (179).png", "artwork (180).png",
+            "artwork (181).png", "artwork (182).png", "artwork (183).png",
+            "artwork (184).png", "artwork (185).png", "artwork (186).png",
+            "artwork (187).png", "artwork (188).png", "artwork (189).png",
+            "artwork (190).png", "artwork (191).png", "artwork (192).png",
+            "artwork (193).png", "artwork (194).png", "artwork (195).png",
+            "artwork (196).png", "artwork (197).png", "artwork (198).png",
+            "artwork (199).png", "artwork (201).png", "artwork (202).png",
+            "artwork (203).png", "artwork (204).png", "artwork (205).png",
+            "artwork (206).png", "artwork (207).png", "artwork (208).png",
+            "artwork (209).png", "artwork (210).png", "artwork (211).png",
+            "artwork (212).png", "artwork (213).png", "artwork (214).png",
+            "artwork (215).png", "artwork (216).png", "artwork (217).png",
+            "artwork (218).png", "artwork (219).png", "artwork (220).png",
+            "artwork (221).png", "artwork (222).png", "artwork (223).png",
+            "artwork (224).png", "artwork (225).png", "artwork (226).png",
+            "artwork (227).png", "artwork (228).png", "artwork (229).png",
+            "artwork (230).png", "artwork (231).png", "artwork (232).png",
+            "artwork (233).png", "artwork (234).png", "artwork (235).png",
+            "artwork (236).png", "artwork (237).png", "artwork (238).png",
+            "artwork (239).png", "artwork (240).png", "artwork (241).png",
+            "artwork (242).png", "artwork (243).png"
+        ];
+
+        const artGrid = document.getElementById('artGrid');
+
+        // Populate Grid
+        artworkFiles.forEach(file => {
+            const item = document.createElement('div');
+            item.className = 'art-item';
+            item.innerHTML = `<img src="Artworks/${file}" alt="Digital Artwork" loading="lazy">`;
+            artGrid.appendChild(item);
+        });
+    </script>
+</body>
+
+</html>
